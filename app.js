@@ -776,14 +776,14 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // Rotating "Because…" placeholder
   const becausePlaceholders = [
-    'Because it changes how I think about…',
-    'Because I keep forgetting that…',
-    'Because this solves a problem I have with…',
-    'Because I want to come back to this when…',
-    'Because it made me question…',
-    'Because someone I respect recommended it.',
-    'Because I need this for…',
-    'Because it explains why…',
+    'it changes how I think about…',
+    'I keep forgetting that…',
+    'this solves a problem I have with…',
+    'I want to come back to this when…',
+    'it made me question…',
+    'someone I respect recommended it.',
+    'I need this for…',
+    'it explains why…',
   ];
   let placeholderIdx = 0;
   let placeholderTimer = null;
